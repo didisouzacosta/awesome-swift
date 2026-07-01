@@ -361,6 +361,8 @@ In parternship with:
 * [TheAnimation](https://github.com/marty-suzuki/TheAnimation) - Type-safe CAAnimation wrapper. It makes preventing to set wrong type values.
 * [ViewAnimator](https://github.com/marcosgriselli/ViewAnimator) - Brings your UI to life with just one line.
 * [YapAnimator](https://github.com/yapstudios/YapAnimator) - Your fast and friendly physics-based animation system.
+* [GlowEffectKit](https://github.com/didisouzacosta/GlowEffectKit) - GlowEffectKit is a SwiftUI SDK for adding animated glow effect to iOS and macOS components.
+* 
 
 ### API
 *Quick libs to get access to third party API services* [back to top](#readme) 
